@@ -1,0 +1,27 @@
+物理题集 识别编辑版 v2.0
+
+本程序复用开源识别组件，应用编辑与Word导出逻辑为本次任务开发。
+代码与许可证随便携包提供，Qt采用LGPL v3开源许可选项并动态加载。
+可修改应用或组件并重新构建；为调试LGPL组件进行逆向工程不受本应用限制。
+
+核心识别组件与模型来源（组件未修改）：
+RapidOCR 3.10.0 Apache-2.0 https://github.com/RapidAI/RapidOCR
+RapidLayout 0.4.1 Apache-2.0 https://github.com/RapidAI/RapidLayout
+RapidLaTeXOCR 0.0.9 MIT https://github.com/RapidAI/RapidLaTeXOCR
+文字模型为RapidOCR提供的PP-OCRv6 ONNX模型，版面模型为layout_cdla。
+公式模型下载自RapidLaTeXOCR官方v0.0.0发布页。
+ONNX Runtime https://github.com/microsoft/onnxruntime
+PaddleOCR模型原始项目 https://github.com/PaddlePaddle/PaddleOCR
+
+界面与文档组件：
+Python 3.12.14 https://www.python.org/downloads/source/
+Qt 6.12.0 https://download.qt.io/archive/qt/6.12/6.12.0/single/
+PySide6/Shiboken6 https://code.qt.io/cgit/pyside/pyside-setup.git/?h=v6.12.0
+Pillow https://github.com/python-pillow/Pillow
+python-docx https://github.com/python-openxml/python-docx
+lxml https://github.com/lxml/lxml
+latex2mathml https://github.com/roniemartinez/latex2mathml
+mathml2omml https://github.com/amedama41/mathml2omml
+
+其余组件许可证附于对应目录，版本见源码requirements.txt。
+Aspose仅用于开发阶段内部渲染验证，不包含在本程序及输出Word文件中。
